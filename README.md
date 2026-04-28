@@ -21,9 +21,4 @@ Simple front-end task planner. Type a task like "cooking" and get a detailed, st
 
 This app is front-end only. Update the template data in src/App.jsx to add or customize tasks.
 
-Optional environment variables (frontend-visible):
 
-- VITE_HF_API_KEY for the Hugging Face API key
-- VITE_HF_MODEL_ID for the default model id
-
-You can also paste the API key in the UI (stored in localStorage).
